@@ -1,0 +1,14 @@
+# Длительность раунда в минутах
+round-time-minutes: 15
+
+# Пауза после конца раунда, прежде чем начнётся новый (секунды)
+restart-delay-seconds: 10
+
+# Предмет, открывающий меню выбора команды
+selector-material: NETHER_STAR
+
+# Точки. Задаются командами /tb setspawn red|blue и /tb setend
+spawns:
+  red: none
+  blue: none
+end-point: none

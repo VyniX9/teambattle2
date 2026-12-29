@@ -1,0 +1,17 @@
+name: TeamBattle
+version: 1.0.1
+main: ru.example.teambattle.TeamBattlePlugin
+api-version: '1.21'
+authors: [you]
+softdepend: [PlaceholderAPI]
+description: Две команды, меню выбора, раунды 15 минут, плейсхолдеры.
+
+commands:
+  teambattle:
+    description: Управление TeamBattle
+    aliases: [tb, teams]
+
+permissions:
+  teambattle.admin:
+    description: Доступ к админ-командам
+    default: op
